@@ -1411,6 +1411,13 @@ a {
   }
 }
 
+/* Keep the Netlify attribution badge clear of the bottom navigation on narrow screens. */
+@media (max-width: 900px) {
+  body:has(#nl-badge-frame) .bottom-nav {
+    padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
